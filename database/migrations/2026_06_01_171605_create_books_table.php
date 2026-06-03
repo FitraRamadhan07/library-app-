@@ -19,7 +19,7 @@ return new class extends Migration
             $table->string('publisher');
             $table->year('year');
             $table->unsignedInteger('stock');
-            $table->text('description');
+            $table->text('description')->nullable(true);
 
             $table->timestamps();
         });
